@@ -1,9 +1,9 @@
 {
-    "version": "0.29.1",
+    "version": "0.29.2",
     "homepage": "https://github.com/Wesley-Young/Cecilia",
     "license": "GPL-3.0-only",
-    "url": "https://github.com/Wesley-Young/Cecilia/releases/download/v0.29.1/Cecilia-win-x64-Portable.zip",
-    "hash": "314b6c448f1f5123f80b2100020a3804b59e45ad00af8b6d5bc5a16670f94df0",
+    "url": "https://github.com/Wesley-Young/Cecilia/releases/download/v0.29.2/Cecilia-win-x64-Portable.zip",
+    "hash": "8988c6e44a1f77b3c199e4ad3707984f5a2ee3bca4fd796b9cebeca53a34efaa",
     "extract_dir": "current",
     "persist": "data",
     "shortcuts": [
